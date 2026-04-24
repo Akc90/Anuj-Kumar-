@@ -1,0 +1,14 @@
+{
+  "name": "AI Secure Notes – Second Brain",
+  "description": "A secure, AI-powered note-taking SaaS with Glassmorphism UI, Gemini AI summarization, OCR, and smart productivity tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI-powered search",
+    "OCR text extraction",
+    "Secure notes encryption",
+    "Multi-language support"
+  ]
+}
